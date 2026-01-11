@@ -24,7 +24,7 @@ BNHP Web3 Super App - 融合社交、钱包与交易的下一代Web3应用
 | 状态管理 | React Hooks |
 | 导航 | React Navigation |
 | MPC钱包 | Web3Auth Core Kit |
-| 多链支持 | OKX js-wallet-sdk |
+| 多链支持 | js-wallet-sdk |
 | Dapp交互 | react-native-webview |
 | DEX聚合 | 0x Protocol API |
 | 后端数据库 | Supabase (PostgreSQL) |
