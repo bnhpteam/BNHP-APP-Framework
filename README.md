@@ -40,7 +40,6 @@ pnpm install
 pnpm start
 ```
 
-使用Expo Go应用扫描二维码即可在手机上实时预览。
 
 详细的配置和开发步骤请参考项目文档。
 
