@@ -19,6 +19,7 @@
     "@walletconnect/react-native-compat": "^2.23.1",
     "@web3auth/base": "^9.7.0",
     "@web3auth/react-native-sdk": "^8.1.0",
+    "dotenv": "^17.2.3",
     "ethers": "5.7.2",
     "expo": "~54.0.31",
     "expo-crypto": "^15.0.8",
